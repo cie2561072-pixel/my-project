@@ -1,0 +1,26 @@
+1-ээс 100 хүртэл тоонуудыг хэвлэх for i in range(1,101):print(!)
+1-ээс п хүртлэх тоонуудын нийлбэрийг олох = int(input()) sum= n * (n+1) // 2 n
+1-ээс п хүртлэх сондгой тоонуудыг хэвлэх n = int(input())
+Тэгш тоонуудын нийлбэрийг олох n = int(input()) sum = (n//2) * (n//2 + 1) print(sum)
+и факториоал олох (n!) n = int(input(() fact = 1 for i in range(1,n+1): fact *=i print(fact)
+Фибоначигийн дараалал (п гишүүн хүртэлс) n = int(input()) a,b=0,1  for_in range(n):print(a,end='a,b=b,a+b
+Хамгийн их тоог олох numbers = list(map(int,input().split())) print(max(numbers))
+Нэрийг давтан хэвлэх name,,count=input(),int input() for_in range(count):print(name)
+Тооноос цифрүүдийг хэвлэх num = input() print(' '.join(num))
+Тоог урвуулж гаргах num = input() print(num[::-1])
+While ашиглан 1-ээс п хүртэл хэвлэх n = int(input()) i = 1 while i <= n:print(i)
+While ашиглан нийлбэр олох n = int(input()) sum = 0 while i <= n: sum +=i i +=1
+Нууц үг ашиглах password = "secret" while input("Нууц үг: ") != password: print("Буруу!) print("ЗөВ!)
+Анхны тоо эсэхийг шалгах n = int(input()) i = 2 is_prime = False break i +=1 print(is_prime and n > 1)
+Цифрүүдийн нийлбэр n = int(input()) sum = 0 while n > 0: sum += n % 10 n //= 10 print(sum)
+0 ороход зогсох while (num := int(input())) != 0: print(num)
+Бүх цифр тэгш эсэх n = input() print(all(int(d)%2 == 0 for d in n))
+Palindrome шалгах n = input() print(n ==n[::-1])
+Тоо таах тоглоом import random target = random.randint(1, 100) while (guess := int(input("Таах: "))) != target: print("Их" if guess > target else " ara") print("ЗөВ!)
+Өгөгдсөн тоог анхдагч үржвэрүүдийн үржвэр болгон задлах prime_factors(n): factors = [] divisor = 2 while n > 1: while n % divisor == 0: factors.append(divisor) n = n // divisor divisor += 1 return factors
+                                                                                         
+
+                                     
+                                     
+                                      
+                                    
